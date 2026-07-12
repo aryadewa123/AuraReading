@@ -1,3 +1,9 @@
+# In Development..... DO NOT OPEN
+
+I made this shit, because i'm too lazy to read. I just want to listen
+
+Might as well add some background music shit.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
